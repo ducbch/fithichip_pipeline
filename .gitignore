@@ -1,0 +1,18 @@
+# Claude Code
+.claude/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Conda environment (1.9GB)
+hichip-pipeline/
+
+# Reference data (GTFs, chrom sizes, derived annotation BEDs)
+reference/hg19/gencode.*.gtf.gz
+reference/hg38/gencode.*.gtf.gz
+reference/*/annotation/
+
+# FitHiChIP output and intermediate files
+*.mcool
+*.cool
+*.allValidPairs

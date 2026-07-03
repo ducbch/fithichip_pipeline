@@ -1,0 +1,26 @@
+name: hichip-pipeline
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  # Python core
+  - python=3.10
+  # Python packages (installed via conda, some resolved from pypi)
+  - numpy
+  - scipy
+  - networkx
+  - cooler
+  - hic2cool
+  - hic-straw
+  # R
+  - r-base>=4.0
+  - r-data.table
+  - r-ggplot2
+  - r-optparse
+  - r-fdrtool
+  - bioconductor-genomicranges
+  # CLI tools
+  - bedtools
+  - samtools
+  - macs2
